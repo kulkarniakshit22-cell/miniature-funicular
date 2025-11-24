@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Biosphere Reserve Annual Exhibition</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(135deg, #d7f5e8 0%, #9bd3b6 50%, #5e8d4d 100%);
+      color: #2e2e2e;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 16px;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.15);
+    }
+
+    .top-images {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      gap: 8px;
+    }
+
+    .top-images img {
+      width: 40vw;
+      max-width: 110px;
+      height: auto;
+      border-radius: 12px;
+      background: #e2f7ec;
+      padding: 6px;
+      border: 2px solid #2e8b57;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      font-size: 2.4em;
+      text-align: center;
+      margin-top: 10px;
+      color: #1f5f3b;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 1.7em;
+      margin-top: 35px;
+      color: #145c2f;
+      border-left: 6px solid #ffd700;
+      padding-left: 10px;
+    }
+
+    h3 {
+      font-size: 1.3em;
+      margin-top: 20px;
+      color: #176bb0;
+    }
+
+    p, ul, li {
+      background: rgba(226, 247, 236, 0.91);
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      font-size: 1.05em;
+      line-height: 1.6;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 0 0 12px 0;
+    }
+
+    li {
+      background: linear-gradient(90deg, #c8f9e5, #b5e8ce);
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 20px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      background: #e2f7ec;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 420px;
+      background: #e2f7ec;
+    }
+
+    th {
+      background: #2e8b57;
+      color: #f8fff9;
+      padding: 12px;
+      font-size: 1.1em;
+      letter-spacing: 0.5px;
+      text-align: left;
+    }
+
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .participants {
+      background: linear-gradient(45deg, #b0f7dc, #85e9b2);
+      font-size: 1.2em;
+      padding: 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .link-section {
+      background: linear-gradient(45deg, #50c878, #2e8b57);
+      color: #f8fff9;
+      padding: 15px;
+      border-radius: 14px;
+      text-align: center;
+      margin-top: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    .link-section a {
+      color: #fff;
+      font-weight: bold;
+      font-size: 1.1em;
+      text-decoration: underline;
+      word-break: break-all;
+    }
+
+    .thank-you {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 1.8em;
+      background: linear-gradient(45deg, #4facfe, #00f2fe);
+      padding: 20px;
+      border-radius: 16px;
+      color: white;
+      font-weight: 700;
+      letter-spacing: 1px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.09);
+      border: 1.5px solid #0077b6;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+        border-radius: 0;
+        max-width: 100vw;
+        box-shadow: none;
+      }
+
+      h1 {
+        font-size: 1.7em;
+        margin-top: 6px;
+      }
+
+      h2 {
+        font-size: 1.3em;
+        margin-top: 24px;
+      }
+
+      h3 {
+        font-size: 1.1em;
+        margin-top: 14px;
+      }
+
+      p, li, .participants {
+        font-size: 1em;
+        padding: 11px;
+        border-radius: 8px;
+      }
+
+      .table-responsive {
+        border-radius: 6px;
+        margin-top: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.14);
+      }
+
+      table {
+        font-size: 0.9em;
+        min-width: 340px;
+      }
+
+      th, td {
+        padding: 7px;
+      }
+
+      .thank-you {
+        font-size: 1.3em;
+        margin-top: 24px;
+        padding: 14px;
+        border-radius: 10px;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        border: 1.2px solid #0077b6;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Left & Top Right Images -->
+  <div class="top-images">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpqgAIAOdcK5a2n273q5DH2wykd1LY0HG5RA&s" alt="Logo Left" />
+    <img src="https://usoindia.org/wp-content/uploads/2025/06/Jun-5-1-240x300.jpg" alt="Logo Right" />
+  </div>
+
+  <h1>Biosphere Reserve Annual Exhibition</h1>
+
+  <h2>About the Program</h2>
+  <p>
+    The program was designed to equip school students with a deep and scientific understanding
+    of some of the most pressing environmental challenges of our time. Participants actively
+    explored crucial topics such as climate change, biodiversity loss, and sustainable living
+    practices.
+  </p>
+  <p>
+    Through innovative and experiential learning methods, Biosphere Reserve Champions aimed to
+    empower students and schools to raise awareness within their local communities. The program
+    not only enhanced environmental literacy but also nurtured a sense of responsibility,
+    encouraging students to take meaningful action.
+  </p>
+  <p>
+    By engaging in hands-on activities, students, teachers, and communities across India were
+    inspired to become proactive advocates for a sustainable and resilient future.
+  </p>
+  <div class="link-section">
+    <p>
+      For more information, visit the official page:<br>
+      <a href="https://usoindia.org/school_activities/biosphere-reserve-champions/" target="_blank">Biosphere Reserve Champions</a>
+    </p>
+  </div>
+
+  <h2>Participants</h2>
+  <p class="participants">AKSHIT KULKARNI, TAKSHEEL BHADANIA, KRISHNA, MANYA PATEL, VANSHI RABADIA</p>
+
+  <h2>What We Did</h2>
+  <p>
+    We represented the importance of biosphere reserves and conservation. We also showed the
+    various renewable forms of energy like solar energy, wind energy, and we also included
+    rainwater harvesting. We made a model of biosphere reserve inculcating the SDGs which can be helpful to create a healthier ecosystem in the world.
+  </p>
+
+  <h2>About Biosphere Reserves</h2>
+  <p>
+    Biosphere reserves are the protected areas meant for the conservation of plants and animals.
+    They also restore the traditional life of the tribals living in that vicinity. They conserve
+    the biodiversity of that area.
+  </p>
+
+  <h3>Core Zone</h3>
+  <p>
+    This is a legally protected area where human intervention is strictly prohibited. It is the
+    innermost undisturbed ecosystem.
+  </p>
+
+  <h3>Buffer Zone</h3>
+  <p>
+    The area surrounding the core zone is the buffer zone. Here only the research and educational
+    activities are permitted to humans. These activities should not obstruct the conservation
+    objectives of the core area.
+  </p>
+
+  <h3>Transition Zone</h3>
+  <p>
+    It is the peripheral area of a biosphere reserve where human activities like cropping,
+    recreation, forestry, and settlements are permitted with the cooperation of reserve management
+    and local people. Through these activities, the degraded area is restored to its natural form.
+  </p>
+
+  <h2>Biosphere Reserves in India</h2>
+  <div class="table-responsive">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Location</th>
+          <th>Year Established</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Nilgiri Biosphere Reserve</td><td>Tamil Nadu, Kerala, Karnataka</td><td>1986</td></tr>
+        <tr><td>Gulf of Mannar Biosphere Reserve</td><td>Tamil Nadu</td><td>1989</td></tr>
+        <tr><td>Sundarbans Biosphere Reserve</td><td>West Bengal</td><td>1989</td></tr>
+        <tr><td>Nanda Devi Biosphere Reserve</td><td>Uttarakhand</td><td>1988</td></tr>
+        <tr><td>Nokrek Biosphere Reserve</td><td>Meghalaya</td><td>1988</td></tr>
+        <tr><td>Pachmarhi Biosphere Reserve</td><td>Madhya Pradesh</td><td>1999</td></tr>
+        <tr><td>Simlipal Biosphere Reserve</td><td>Odisha</td><td>1994</td></tr>
+        <tr><td>Achanakmar-Amarkantak Biosphere Reserve</td><td>Chhattisgarh, Madhya Pradesh</td><td>2005</td></tr>
+        <tr><td>Agasthyamalai Biosphere Reserve</td><td>Kerala, Tamil Nadu</td><td>2001</td></tr>
+        <tr><td>Great Nicobar Biosphere Reserve</td><td>Andaman and Nicobar Islands</td><td>2013</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Importance of Biosphere Reserves</h2>
+  <ul>
+    <li>Conservation</li>
+    <li>Development</li>
+    <li>Restoration</li>
+    <li>Education and Research</li>
+    <li>Healthy Ecosystem</li>
+  </ul>
+
+  <div class="thank-you">
+    <p>THANK YOU</p>
+  </div>
+
+</body>
+</html>
